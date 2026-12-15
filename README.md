@@ -75,3 +75,4 @@ It is a single archive of your racks, macro mappings and scan list, written to t
 Windows is a trademark of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies GmbH; CLAP is developed by the CLAP audio plug-in association. Ohm Studio Pro is an independent product and is not affiliated with or endorsed by these vendors.
 
 <!-- m:fd57a4d41f -->
+
